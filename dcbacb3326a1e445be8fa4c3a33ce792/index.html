@@ -1,0 +1,1888 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <meta name="googlebot" content="noindex, nofollow" />
+  <title>ফারজানা আক্তার — গর্ভকালীন মেডিকেল জার্নাল ও ওয়ার্কফ্লো</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Warm Editorial Palette: Botanical Pine + Warm Linen + Terracotta */
+      --rail: #192824;
+      --rail-elev: #22342f;
+      --rail-hover: #2a403a;
+      --rail-line: rgba(244, 239, 230, 0.12);
+      --rail-ink: #f7f4ee;
+      --rail-muted: #a6bdb4;
+
+      --linen: #f7f3ec;
+      --paper: #ffffff;
+      --paper-soft: #faf7f2;
+      --sand: #e7dfd2;
+      --sand-strong: #d5c9b6;
+
+      --ink: #1c2422;
+      --ink-2: #43504c;
+      --ink-3: #76847f;
+
+      --terra: #c85a47;
+      --terra-soft: #fdf0ed;
+      --terra-line: #f5cfc7;
+
+      --sage: #2b6e52;
+      --sage-soft: #edf7f2;
+      --sage-line: #c4e4d5;
+
+      --ochre: #b56a12;
+      --ochre-soft: #fdf6e9;
+      --ochre-line: #f3dba8;
+
+      --crimson: #b42318;
+      --crimson-soft: #fef3f2;
+      --crimson-line: #fecdca;
+
+      --sidebar-w: min(456px, 38vw);
+      --shadow-card: 0 2px 10px rgba(25, 40, 36, 0.04), 0 1px 2px rgba(25, 40, 36, 0.03);
+      --shadow-lift: 0 10px 28px rgba(25, 40, 36, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      height: 100%;
+      font-family: 'Hind Siliguri', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--linen);
+      color: var(--ink);
+      font-size: 15.5px;
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+      font-variant-numeric: tabular-nums;
+    }
+
+    svg.ico {
+      width: 16px;
+      height: 16px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.85;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    /* 2-COLUMN EDITORIAL APP SHELL */
+    .app-shell {
+      display: flex;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    /* ======================================================= */
+    /* LEFT MATTE PINE RAIL (+20% WIDER = 456px, SCROLLABLE)   */
+    /* ======================================================= */
+    .sidebar {
+      width: var(--sidebar-w);
+      min-width: 390px;
+      flex-shrink: 0;
+      background: var(--rail);
+      color: var(--rail-ink);
+      height: 100vh;
+      overflow-y: auto;
+      padding: 26px 22px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      z-index: 60;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(247, 244, 238, 0.22) transparent;
+    }
+
+    .sidebar > * { flex-shrink: 0; }
+
+    .sidebar-close {
+      display: none;
+      align-self: flex-end;
+      background: var(--rail-elev);
+      color: var(--rail-ink);
+      border: 1px solid var(--rail-line);
+      border-radius: 9px;
+      padding: 6px 12px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Editorial Patient Header */
+    .profile-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .monogram {
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      background: #2b3f39;
+      border: 1px solid rgba(242, 181, 165, 0.35);
+      color: #f6c2b4;
+      font-size: 1.45rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .p-info { flex: 1; min-width: 0; }
+
+    .p-name-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .p-name {
+      font-size: 1.38rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+
+    .blood-tag {
+      background: rgba(200, 90, 71, 0.22);
+      border: 1px solid rgba(246, 194, 180, 0.38);
+      color: #ffd5ca;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .p-sub {
+      font-size: 0.84rem;
+      color: var(--rail-muted);
+      margin-top: 3px;
+    }
+
+    /* Hero Ring Progress Card inside Left Rail */
+    .ring-card {
+      background: var(--rail-elev);
+      border: 1px solid var(--rail-line);
+      border-radius: 18px;
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .ring-wrap {
+      position: relative;
+      width: 78px;
+      height: 78px;
+      flex-shrink: 0;
+    }
+
+    .ring-wrap svg {
+      width: 78px;
+      height: 78px;
+      transform: rotate(-90deg);
+    }
+
+    .ring-bg {
+      fill: none;
+      stroke: rgba(247, 244, 238, 0.12);
+      stroke-width: 6.5;
+    }
+
+    .ring-fg {
+      fill: none;
+      stroke: #e58371;
+      stroke-width: 6.5;
+      stroke-linecap: round;
+      transition: stroke-dashoffset 0.7s ease;
+    }
+
+    .ring-pct {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .ring-details { flex: 1; min-width: 0; }
+
+    .ring-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #f6c2b4;
+      letter-spacing: 0.02em;
+      margin-bottom: 3px;
+    }
+
+    .ring-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #e58371;
+      box-shadow: 0 0 0 3px rgba(229, 131, 113, 0.25);
+    }
+
+    .ring-weeks {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.25;
+    }
+
+    .ring-edd {
+      font-size: 0.82rem;
+      color: var(--rail-muted);
+      margin-top: 3px;
+    }
+
+    /* Segmented View Switcher */
+    .seg-nav {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: rgba(0, 0, 0, 0.24);
+      padding: 4px;
+      border-radius: 12px;
+      gap: 4px;
+      border: 1px solid var(--rail-line);
+    }
+
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--rail-muted);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 9px 10px;
+      border-radius: 9px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: all 0.16s ease;
+    }
+
+    .seg-btn:hover { color: #ffffff; }
+
+    .seg-btn.active {
+      background: #f7f3ec;
+      color: #192824;
+      font-weight: 700;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+    }
+
+    /* Vitals Section in Left Rail */
+    .rail-sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--rail-muted);
+      margin-bottom: 9px;
+    }
+
+    .rail-hint {
+      font-size: 0.72rem;
+      color: #f6c2b4;
+      font-weight: 500;
+    }
+
+    .vitals-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .v-tile {
+      background: var(--rail-elev);
+      border: 1px solid var(--rail-line);
+      border-radius: 12px;
+      padding: 10px 12px;
+      cursor: help;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+    }
+
+    .v-tile:hover {
+      background: var(--rail-hover);
+      border-color: rgba(246, 194, 180, 0.55);
+      transform: translateY(-1px);
+    }
+
+    .v-k {
+      font-size: 0.74rem;
+      color: var(--rail-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .v-k span:last-child { opacity: 0.6; font-size: 0.72rem; }
+    .v-tile:hover .v-k span:last-child { opacity: 1; color: #f6c2b4; }
+
+    .v-v {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-top: 2px;
+    }
+
+    .v-tile.good .v-v { color: #b7e4c7; }
+    .v-tile.warn { border-color: rgba(243, 219, 168, 0.35); background: rgba(181, 106, 18, 0.15); }
+    .v-tile.warn .v-v { color: #fde68a; }
+
+    /* Mini Weight Trend Card (SVG Sparkline) */
+    .spark-card {
+      background: var(--rail-elev);
+      border: 1px solid var(--rail-line);
+      border-radius: 14px;
+      padding: 13px 15px;
+      cursor: help;
+    }
+
+    .spark-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 8px;
+    }
+
+    .spark-title { font-size: 0.82rem; font-weight: 600; color: var(--rail-muted); }
+    .spark-val { font-size: 0.9rem; font-weight: 700; color: #b7e4c7; }
+
+    .spark-svg { width: 100%; height: 48px; display: block; overflow: visible; }
+
+    .spark-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.7rem;
+      color: var(--rail-muted);
+      margin-top: 4px;
+    }
+
+    /* Matte Rail Accordions */
+    .acc-stack { display: flex; flex-direction: column; gap: 9px; }
+
+    details.r-acc {
+      background: var(--rail-elev);
+      border: 1px solid var(--rail-line);
+      border-radius: 13px;
+    }
+
+    details.r-acc summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    details.r-acc summary::-webkit-details-marker { display: none; }
+    details.r-acc summary:hover { background: rgba(255, 255, 255, 0.03); }
+
+    .sum-l { display: inline-flex; align-items: center; gap: 9px; }
+    .sum-l .ico { color: #e58371; }
+    details.r-acc.alert-acc .sum-l .ico { color: #fca5a5; }
+
+    .chev { color: var(--rail-muted); font-size: 0.85rem; transition: transform 0.2s ease; }
+    details.r-acc[open] .chev { transform: rotate(180deg); }
+
+    .r-body {
+      padding: 0 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 0.84rem;
+      color: #dce7e2;
+      border-top: 1px solid var(--rail-line);
+      padding-top: 10px;
+    }
+
+    .r-row {
+      background: rgba(0, 0, 0, 0.2);
+      border-radius: 9px;
+      padding: 8px 10px;
+      line-height: 1.5;
+    }
+
+    .r-row strong { color: #ffffff; }
+    .r-row.good { background: rgba(43, 110, 82, 0.26); border-left: 3px solid #74c69d; }
+    .r-row.warn { background: rgba(181, 106, 18, 0.24); border-left: 3px solid #f4c469; }
+    .r-row.danger { background: rgba(180, 35, 24, 0.26); border-left: 3px solid #f87171; }
+
+    /* MOBILE TOP BAR */
+    .mobile-bar {
+      display: none;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--rail);
+      color: #ffffff;
+      padding: 12px 16px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .mobile-toggle {
+      background: #f7f3ec;
+      color: #192824;
+      border: none;
+      border-radius: 9px;
+      padding: 8px 13px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .mobile-title { font-size: 0.98rem; font-weight: 700; line-height: 1.2; }
+    .mobile-sub { font-size: 0.75rem; color: var(--rail-muted); }
+
+    .backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 20, 0.55);
+      z-index: 55;
+      backdrop-filter: blur(2px);
+    }
+
+    .backdrop.open { display: block; }
+
+    /* ======================================================= */
+    /* RIGHT WARM LINEN CANVAS (WORKFLOW AT THE VERY TOP)      */
+    /* ======================================================= */
+    .main-content {
+      flex: 1;
+      min-width: 0;
+      height: 100vh;
+      overflow-y: auto;
+      padding: 28px 34px 72px;
+    }
+
+    .main-inner { max-width: 840px; margin: 0 auto; }
+    .panel { display: none; }
+    .panel.active { display: block; }
+
+    .pane-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .pane-head h2 {
+      font-size: 1.48rem;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    .ctrl-btns {
+      display: inline-flex;
+      background: var(--paper);
+      border: 1px solid var(--sand);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .small-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-2);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .small-btn:hover { background: var(--linen); color: var(--ink); }
+
+    /* ORGANIC EDITORIAL TIMELINE TREE (BOTTOM -> TOP) */
+    .tree {
+      position: relative;
+      padding-left: 44px;
+    }
+
+    .tree::before {
+      content: "";
+      position: absolute;
+      left: 16px;
+      top: 20px;
+      bottom: 20px;
+      width: 2.5px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, var(--terra) 0%, var(--sage) 48%, #c7d4ce 100%);
+    }
+
+    .tri-divider {
+      position: relative;
+      margin: 24px 0 12px;
+      display: flex;
+      align-items: center;
+    }
+
+    .tri-divider:first-child { margin-top: 0; }
+
+    .tri-divider::before {
+      content: "";
+      position: absolute;
+      left: -32px;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--linen);
+      border: 2.5px solid var(--sage);
+    }
+
+    .tri-divider span {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--sage);
+      background: var(--sage-soft);
+      border: 1px solid var(--sage-line);
+      padding: 2px 12px;
+      border-radius: 999px;
+    }
+
+    .tri-divider.tri-3::before { border-color: var(--terra); background: var(--terra-soft); }
+    .tri-divider.tri-3 span { color: var(--terra); background: var(--terra-soft); border-color: var(--terra-line); }
+
+    .branch {
+      position: relative;
+      background: var(--paper);
+      border: 1px solid var(--sand);
+      border-radius: 18px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-card);
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .branch:hover {
+      border-color: var(--sand-strong);
+      box-shadow: var(--shadow-lift);
+    }
+
+    /* Node Marker */
+    .branch::before {
+      content: "";
+      position: absolute;
+      left: -35px;
+      top: 24px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--paper);
+      border: 2.5px solid var(--sage);
+      z-index: 2;
+    }
+
+    /* Connecting Arm */
+    .branch::after {
+      content: "";
+      position: absolute;
+      left: -19px;
+      top: 31px;
+      width: 19px;
+      height: 2px;
+      background: var(--sand-strong);
+    }
+
+    /* Active Top Stage */
+    .branch.is-current {
+      border: 1.5px solid #e9a89b;
+      box-shadow: 0 12px 32px rgba(200, 90, 71, 0.09);
+    }
+
+    .branch.is-current::before {
+      background: var(--terra);
+      border-color: var(--terra);
+      box-shadow: 0 0 0 5px rgba(200, 90, 71, 0.18);
+    }
+
+    .branch.is-current::after { background: #e9a89b; }
+
+    .branch.is-root::before {
+      background: var(--sage);
+      border-color: var(--sage);
+    }
+
+    .branch-head {
+      width: 100%;
+      background: transparent;
+      border: none;
+      text-align: left;
+      font-family: inherit;
+      padding: 18px 20px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .branch-date {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-3);
+    }
+
+    .branch.is-current .branch-date { color: var(--terra); font-weight: 700; }
+
+    .branch-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-top: 2px;
+      line-height: 1.35;
+    }
+
+    .chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+
+    .chip {
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--paper-soft);
+      color: var(--ink-2);
+      border: 1px solid var(--sand);
+    }
+
+    .chip.green { background: var(--sage-soft); color: var(--sage); border-color: var(--sage-line); }
+    .chip.amber { background: var(--ochre-soft); color: var(--ochre); border-color: var(--ochre-line); }
+    .chip.pink { background: var(--terra-soft); color: var(--terra); border-color: var(--terra-line); }
+    .chip.blue { background: #eef4f8; color: #2b5973; border-color: #d0e1ec; }
+
+    .expand-pill {
+      flex-shrink: 0;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-2);
+      background: var(--linen);
+      border: 1px solid var(--sand);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-top: 2px;
+    }
+
+    .branch.open .expand-pill {
+      background: var(--rail);
+      color: #ffffff;
+      border-color: var(--rail);
+    }
+
+    .branch-body {
+      display: none;
+      padding: 0 20px 20px;
+      border-top: 1px solid #f0eae0;
+    }
+
+    .branch.open .branch-body { display: block; }
+
+    /* Sub-tabs inside Node */
+    .sub-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 14px 0 14px;
+    }
+
+    .sub-tab {
+      border: 1px solid var(--sand);
+      background: var(--paper-soft);
+      color: var(--ink-2);
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .sub-tab:hover { border-color: var(--ink-2); color: var(--ink); }
+
+    .sub-tab.active {
+      background: var(--rail);
+      color: #ffffff;
+      border-color: var(--rail);
+    }
+
+    .sub-panel { display: none; }
+    .sub-panel.active { display: block; }
+
+    /* Clean Editorial Key-Value Rows (NOT boxy AI grid!) */
+    .metric-table {
+      display: flex;
+      flex-direction: column;
+      background: var(--paper-soft);
+      border: 1px solid var(--sand);
+      border-radius: 13px;
+      overflow: hidden;
+    }
+
+    .m-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 11px 15px;
+      border-bottom: 1px solid #eee7dc;
+      transition: background 0.14s ease;
+    }
+
+    .m-row:last-child { border-bottom: none; }
+    .m-row[data-tip] { cursor: help; }
+    .m-row[data-tip]:hover { background: #ffffff; }
+
+    .m-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 0.88rem;
+      color: var(--ink-2);
+      font-weight: 500;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #9ca3af;
+      flex-shrink: 0;
+    }
+
+    .m-row.good .status-dot { background: var(--sage); }
+    .m-row.warn .status-dot { background: var(--ochre); }
+
+    .m-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-align: right;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .m-row.good .m-right { color: var(--sage); }
+    .m-row.warn .m-right { color: var(--ochre); }
+
+    .m-info {
+      font-size: 0.78rem;
+      color: var(--ink-3);
+      opacity: 0.7;
+    }
+
+    .m-row[data-tip]:hover .m-info { color: var(--terra); opacity: 1; }
+
+    /* Dual Cards (To-Do / Food) */
+    .dual-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+
+    .dual-card {
+      border-radius: 14px;
+      padding: 15px 17px;
+      border: 1px solid var(--sand);
+    }
+
+    .dual-card.do-box { background: var(--sage-soft); border-color: var(--sage-line); }
+    .dual-card.dont-box { background: var(--crimson-soft); border-color: var(--crimson-line); }
+
+    .dual-card h4 {
+      font-size: 0.96rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      padding-bottom: 7px;
+      border-bottom: 1px solid rgba(25, 40, 36, 0.08);
+    }
+
+    .dual-card.do-box h4 { color: var(--sage); }
+    .dual-card.dont-box h4 { color: var(--crimson); }
+
+    .dual-card ul { list-style: none; display: flex; flex-direction: column; gap: 7px; font-size: 0.88rem; color: var(--ink-2); }
+    .dual-card li { padding-left: 18px; position: relative; line-height: 1.5; }
+    .dual-card.do-box li::before { content: "✓"; position: absolute; left: 0; color: var(--sage); font-weight: 700; }
+    .dual-card.dont-box li::before { content: "✕"; position: absolute; left: 0; color: var(--crimson); font-weight: 700; font-size: 0.78rem; top: 1px; }
+
+    /* Meds List */
+    .med-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; }
+    .med-item { background: var(--paper-soft); border: 1px solid var(--sand); border-left: 3.5px solid var(--sage); border-radius: 12px; padding: 11px 13px; }
+    .med-item.short { border-left-color: var(--ochre); background: #fffdf7; }
+    .med-name { font-weight: 700; font-size: 0.95rem; color: var(--ink); }
+    .med-dose { font-size: 0.83rem; color: var(--sage); font-weight: 600; margin-top: 2px; }
+    .med-item.short .med-dose { color: var(--ochre); }
+    .med-why { font-size: 0.81rem; color: var(--ink-3); margin-top: 2px; }
+
+    /* Thumbnails */
+    .thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(126px, 1fr)); gap: 10px; }
+    .thumb { background: var(--paper); border: 1px solid var(--sand); border-radius: 12px; overflow: hidden; cursor: pointer; padding: 0; text-align: left; font-family: inherit; transition: border-color 0.15s ease, transform 0.15s ease; }
+    .thumb:hover { transform: translateY(-2px); border-color: var(--terra); }
+    .thumb img { width: 100%; height: 98px; object-fit: cover; display: block; background: #e8e2d8; }
+    .thumb-cap { padding: 7px 8px; font-size: 0.75rem; font-weight: 600; color: var(--ink-2); line-height: 1.3; }
+
+    /* GALLERY PANEL */
+    .filter-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    .f-btn { border: 1px solid var(--sand); background: var(--paper); color: var(--ink-2); font-family: inherit; font-size: 0.84rem; font-weight: 600; padding: 6px 13px; border-radius: 999px; cursor: pointer; }
+    .f-btn.active { background: var(--rail); color: #ffffff; border-color: var(--rail); }
+    .search-in { margin-left: auto; border: 1px solid var(--sand); background: var(--paper); border-radius: 999px; padding: 6px 14px; font-family: inherit; font-size: 0.86rem; min-width: 205px; outline: none; }
+    .search-in:focus { border-color: var(--rail); }
+    .gal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 13px; }
+    .gal-card { background: var(--paper); border: 1px solid var(--sand); border-radius: 13px; overflow: hidden; cursor: pointer; box-shadow: var(--shadow-card); transition: border-color 0.15s ease, transform 0.15s ease; }
+    .gal-card:hover { transform: translateY(-3px); border-color: var(--terra); }
+    .gal-card img { width: 100%; height: 136px; object-fit: cover; display: block; }
+    .gal-meta { padding: 8px 10px; }
+    .gal-date { font-size: 0.73rem; font-weight: 600; color: var(--terra); }
+    .gal-title { font-size: 0.84rem; font-weight: 600; color: var(--ink); margin-top: 2px; }
+
+    /* FLOATING POSITIVE / NEGATIVE TOOLTIP */
+    .smart-tip {
+      position: fixed;
+      z-index: 9999;
+      width: min(340px, 90vw);
+      background: #14211e;
+      color: #f7f4ee;
+      border: 1px solid rgba(246, 194, 180, 0.35);
+      border-radius: 14px;
+      padding: 13px 15px;
+      box-shadow: 0 18px 42px rgba(15, 25, 22, 0.34);
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 0.14s ease, transform 0.14s ease;
+      font-size: 0.83rem;
+      line-height: 1.5;
+    }
+
+    .smart-tip.show { opacity: 1; transform: translateY(0); }
+    .tip-title { font-weight: 700; font-size: 0.92rem; color: #ffffff; margin-bottom: 4px; }
+    .tip-range { font-size: 0.78rem; color: #a6bdb4; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid rgba(247, 244, 238, 0.12); }
+    .tip-pos { color: #95d5b2; margin-bottom: 5px; }
+    .tip-neg { color: #f6b1a4; }
+
+    /* LIGHTBOX */
+    .lightbox { position: fixed; inset: 0; background: rgba(16, 26, 23, 0.95); z-index: 1000; display: none; flex-direction: column; align-items: center; justify-content: center; padding: 16px; }
+    .lightbox.open { display: flex; }
+    .lb-top { width: 100%; max-width: 1020px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; color: #ffffff; margin-bottom: 12px; }
+    .lb-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lb-btn { background: rgba(255, 255, 255, 0.12); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 12px; border-radius: 8px; cursor: pointer; font-family: inherit; font-size: 0.84rem; text-decoration: none; }
+    .lb-btn:hover { background: rgba(255, 255, 255, 0.22); }
+    .lb-btn.close { background: var(--terra); border-color: var(--terra); }
+    .lb-img-wrap { flex: 1; width: 100%; max-width: 1020px; display: flex; align-items: center; justify-content: center; overflow: auto; }
+    .lb-img-wrap img { max-width: 100%; max-height: 76vh; border-radius: 10px; transition: transform 0.2s ease; }
+    .lb-note { width: 100%; max-width: 1020px; background: rgba(255, 255, 255, 0.09); color: #efeae2; padding: 10px 14px; border-radius: 10px; margin-top: 10px; font-size: 0.88rem; }
+
+    /* MOBILE RESPONSIVE */
+    @media (max-width: 960px) {
+      .app-shell { display: block; height: auto; overflow: visible; }
+      .mobile-bar { display: flex; }
+      .sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: min(90vw, 410px);
+        min-width: 0;
+        transform: translateX(-105%);
+        transition: transform 0.25s ease;
+        box-shadow: 14px 0 38px rgba(15, 23, 20, 0.3);
+      }
+      .sidebar.open { transform: translateX(0); }
+      .sidebar-close { display: inline-block; }
+      .main-content { height: auto; overflow: visible; padding: 18px 14px 56px; }
+      .tree { padding-left: 32px; }
+      .tree::before { left: 10px; }
+      .branch::before { left: -29px; width: 14px; height: 14px; }
+      .branch::after { left: -15px; width: 15px; }
+      .tri-divider::before { left: -26px; }
+      .m-row { flex-direction: column; align-items: flex-start; gap: 3px; }
+      .m-right { text-align: left; }
+      .search-in { width: 100%; margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- MOBILE TOP BAR -->
+  <div class="mobile-bar">
+    <div>
+      <div class="mobile-title">ফারজানা আক্তার • ৩য় ত্রৈমাসিক</div>
+      <div class="mobile-sub" id="mob-ga">বর্তমান সময় গণনা হচ্ছে...</div>
+    </div>
+    <button class="mobile-toggle" onclick="toggleDrawer(true)">
+      <svg class="ico" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <span>ফারজানার তথ্য</span>
+    </button>
+  </div>
+  <div class="backdrop" id="backdrop" onclick="toggleDrawer(false)"></div>
+
+  <div class="app-shell">
+
+    <!-- =========================================================== -->
+    <!-- LEFT MATTE BOTANICAL RAIL (+20% WIDER = 456px, SCROLLABLE)  -->
+    <!-- =========================================================== -->
+    <aside class="sidebar" id="sidebar">
+      <button class="sidebar-close" onclick="toggleDrawer(false)">বন্ধ করুন ✕</button>
+
+      <!-- 1. Editorial Patient Header -->
+      <div class="profile-head">
+        <div class="monogram">ফ</div>
+        <div class="p-info">
+          <div class="p-name-row">
+            <div class="p-name">ফারজানা আক্তার</div>
+            <span class="blood-tag">O Positive (+)</span>
+          </div>
+          <div class="p-sub">২০ বছর • প্রথম গর্ভাবস্থা • LMP: ৩০ মে ২০২৬</div>
+        </div>
+      </div>
+
+      <!-- 2. Visual Circular Progress Ring Card -->
+      <div class="ring-card">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 80 80">
+            <circle class="ring-bg" cx="40" cy="40" r="33" />
+            <circle class="ring-fg" id="ringFg" cx="40" cy="40" r="33" stroke-dasharray="207.3" stroke-dashoffset="54" />
+          </svg>
+          <div class="ring-pct" id="ringPct">৭৪%</div>
+        </div>
+        <div class="ring-details">
+          <div class="ring-badge"><span class="ring-dot"></span>বর্তমান ধাপ • ৩য় ত্রৈমাসিক</div>
+          <div class="ring-weeks" id="ga-now">২৯ সপ্তাহ ৪ দিন</div>
+          <div class="ring-edd" id="ga-left">সম্ভাব্য প্রসব: ৩–১৩ মার্চ ২০২৭ (বাকি ~৭৩ দিন)</div>
+        </div>
+      </div>
+
+      <!-- 3. Segmented View Switcher -->
+      <div class="seg-nav">
+        <button class="seg-btn active" onclick="switchTab('tree-panel', this)">
+          <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.3"/><circle cx="12" cy="12" r="2.3"/><circle cx="12" cy="19" r="2.3"/><line x1="12" y1="7.3" x2="12" y2="9.7"/><line x1="12" y1="14.3" x2="12" y2="16.7"/></svg>
+          <span>ট্রি ওয়ার্কফ্লো (৯)</span>
+        </button>
+        <button class="seg-btn" onclick="switchTab('docs-panel', this)">
+          <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5L5 20"/></svg>
+          <span>সব ছবি (৩১)</span>
+        </button>
+      </div>
+
+      <!-- 4. Key Vitals Bento (Hover for Positive/Negative Guide) -->
+      <div>
+        <div class="rail-sec-head">
+          <span>সর্বশেষ গুরুত্বপূর্ণ তথ্য (১৫ ডিসেম্বর)</span>
+          <span class="rail-hint">হোভার করে ব্যাখ্যা দেখুন ⓘ</span>
+        </div>
+        <div class="vitals-grid">
+          <div class="v-tile good" data-tip="baby_weight">
+            <div class="v-k"><span>শিশুর ওজন</span><span>ⓘ</span></div>
+            <div class="v-v">১,০৫৫ গ্রাম</div>
+          </div>
+          <div class="v-tile good" data-tip="fhr">
+            <div class="v-k"><span>হৃদস্পন্দন</span><span>ⓘ</span></div>
+            <div class="v-v">১৫০ bpm</div>
+          </div>
+          <div class="v-tile warn" data-tip="breech">
+            <div class="v-k"><span>শিশুর অবস্থান</span><span>ⓘ</span></div>
+            <div class="v-v">ব্রিচ (উল্টো)</div>
+          </div>
+          <div class="v-tile good" data-tip="mom_weight_bp">
+            <div class="v-k"><span>মায়ের ওজন ও BP</span><span>ⓘ</span></div>
+            <div class="v-v">৫৫ কেজি • ১২০/৮০</div>
+          </div>
+          <div class="v-tile good" data-tip="placenta_fluid">
+            <div class="v-k"><span>প্লাসেন্টা ও পানি</span><span>ⓘ</span></div>
+            <div class="v-v">পোস্টেরিয়র • পর্যাপ্ত</div>
+          </div>
+          <div class="v-tile" data-tip="hb_rbs">
+            <div class="v-k"><span>রক্ত Hb ও সুগার</span><span>ⓘ</span></div>
+            <div class="v-v">১১.৮ • ৮৬ mg/dL</div>
+          </div>
+          <div class="v-tile good" data-tip="tsh">
+            <div class="v-k"><span>থাইরয়েড (TSH)</span><span>ⓘ</span></div>
+            <div class="v-v">১.৭১৮ (স্বাভাবিক)</div>
+          </div>
+          <div class="v-tile good" data-tip="screening">
+            <div class="v-k"><span>HBsAg / VDRL</span><span>ⓘ</span></div>
+            <div class="v-v">নেগেটিভ</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Visual Mother's Weight Growth Sparkline -->
+      <div class="spark-card" data-tip="mom_weight_bp">
+        <div class="spark-top">
+          <span class="spark-title">মায়ের ওজন বৃদ্ধির গ্রাফ (জুন → ডিসেম্বর)</span>
+          <span class="spark-val">৪৮ → ৫৫ কেজি (+৭)</span>
+        </div>
+        <svg class="spark-svg" viewBox="0 0 320 48" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#74c69d" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#74c69d" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <path d="M 8 34 L 70 34 L 132 40 L 194 34 L 256 12 L 312 6 L 312 48 L 8 48 Z" fill="url(#sparkFill)" />
+          <polyline points="8,34 70,34 132,40 194,34 256,12 312,6" fill="none" stroke="#74c69d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="8" cy="34" r="3" fill="#b7e4c7" />
+          <circle cx="70" cy="34" r="3" fill="#b7e4c7" />
+          <circle cx="132" cy="40" r="3" fill="#fde68a" />
+          <circle cx="194" cy="34" r="3" fill="#b7e4c7" />
+          <circle cx="256" cy="12" r="3" fill="#b7e4c7" />
+          <circle cx="312" cy="6" r="4.2" fill="#e58371" stroke="#ffffff" stroke-width="1.5" />
+        </svg>
+        <div class="spark-labels">
+          <span>জুন (৪৮)</span>
+          <span>জুলাই (৪৮)</span>
+          <span>১ সেপ্টে (৪৬.৮)</span>
+          <span>১৫ সেপ্টে (৪৮)</span>
+          <span>১ ডিসে (৫৪)</span>
+          <span>১৫ ডিসে (৫৫)</span>
+        </div>
+      </div>
+
+      <!-- 6. Expandable Care, Meds, Foods, Emergency & Doctor -->
+      <div class="acc-stack">
+        <details class="r-acc" open>
+          <summary>
+            <span class="sum-l">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M10.5 20.5 3.5 13.5a4.95 4.95 0 1 1 7-7l7 7a4.95 4.95 0 0 1-7 7Z"/><line x1="8.5" y1="8.5" x2="15.5" y2="15.5"/></svg>
+              <span>এখনকার ওষুধের রুটিন (১৫ ডিসে.)</span>
+            </span>
+            <span class="chev">▾</span>
+          </summary>
+          <div class="r-body">
+            <div class="r-row">
+              <strong>সকাল:</strong> খালি পেটে <strong>Exium MUPS 20</strong> (১টি) • ভরা পেটে <strong>Safyron 10</strong> (১টি) + <strong>Neurogen</strong> (১টি, ১ মাস) • ৫ দিন: <strong>Renova XR</strong> (১টি)
+            </div>
+            <div class="r-row">
+              <strong>দুপুর (ভরা পেটে):</strong> <strong>Tab. FeUp</strong> (১টি) — আয়রন (চলবে)
+            </div>
+            <div class="r-row">
+              <strong>রাত:</strong> খালি পেটে <strong>Exium MUPS 20</strong> (১টি) • ভরা পেটে <strong>Coralcal DX</strong> (১টি) + <strong>Safyron 10</strong> + <strong>Neurogen</strong> • ৭ দিন: <strong>Fenofex 120</strong> (১টি) • কষা হলে: <strong>Milk of Magnesia</strong> (৩ চা চামচ)
+            </div>
+            <div class="r-row warn">
+              <strong>মনে রাখবেন:</strong> আয়রন (দুপুর) ও ক্যালসিয়াম (রাত) কখনো একসাথে খাওয়াবেন না।
+            </div>
+          </div>
+        </details>
+
+        <details class="r-acc">
+          <summary>
+            <span class="sum-l">
+              <svg class="ico" viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              <span>করণীয় ও বর্জনীয় (৩য় ত্রৈমাসিক)</span>
+            </span>
+            <span class="chev">▾</span>
+          </summary>
+          <div class="r-body">
+            <div class="r-row good">
+              <strong>করণীয়:</strong> বাম কাতে শোয়া, প্রতিদিন বাচ্চার নড়াচড়া গোনা (২ ঘণ্টায় ১০+ বার), ৮–১০ গ্লাস পানি, হালকা হাঁটাচলা ও নিয়মিত ফলো-আপ।
+            </div>
+            <div class="r-row danger">
+              <strong>বর্জনীয়:</strong> ভারী কাজ, চিত হয়ে দীর্ঘক্ষণ শোয়া, দীর্ঘক্ষণ উপোস থাকা, ডাক্তার ছাড়া ওষুধ খাওয়া, ধুলাবালি ও ধূমপানের ধোঁয়া।
+            </div>
+          </div>
+        </details>
+
+        <details class="r-acc">
+          <summary>
+            <span class="sum-l">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              <span>উপকারী ও ক্ষতিকর খাবার</span>
+            </span>
+            <span class="chev">▾</span>
+          </summary>
+          <div class="r-body">
+            <div class="r-row good">
+              <strong>উপকারী:</strong> ডিম, ছোট ও দেশি মাছ, দুধ/দই, ডাল, পালং ও লাল শাক, খেজুর, বাদাম, কলা, আপেল, লেবু/কমলা (ভিটামিন সি)।
+            </div>
+            <div class="r-row danger">
+              <strong>এড়িয়ে চলবেন:</strong> অতিরিক্ত তেল-ঝাল-মসলা, আধা-সেদ্ধ ডিম/মাংস, কাঁচা পেঁপে ও অতিরিক্ত আনারস, অতিরিক্ত চা-কফি, কোল্ড ড্রিংকস ও খোলা খাবার।
+            </div>
+          </div>
+        </details>
+
+        <details class="r-acc alert-acc">
+          <summary>
+            <span class="sum-l">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              <span>জরুরি সতর্কতা সংকেত</span>
+            </span>
+            <span class="chev">▾</span>
+          </summary>
+          <div class="r-body">
+            <div class="r-row danger">
+              রক্তপাত বা পানি ভাঙা, তীব্র পেটব্যথা, বাচ্চার নড়াচড়া হঠাৎ কমে যাওয়া, তীব্র মাথাব্যথা/চোখে ঝাপসা দেখা, মুখ-পা হঠাৎ খুব ফুলে যাওয়া বা ১০০.৪°F+ জ্বর হলে সাথে সাথে হাসপাতালে নিন।
+            </div>
+          </div>
+        </details>
+
+        <details class="r-acc" open>
+          <summary>
+            <span class="sum-l">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <span>ডাক্তারের চেম্বার ও সিরিয়াল</span>
+            </span>
+            <span class="chev">▾</span>
+          </summary>
+          <div class="r-body">
+            <div class="r-row">
+              <strong>ডাঃ আরশিয়া মর্জান মিলি</strong> • FCPS (Obs &amp; Gynae), DMU<br />
+              • <strong>এপিক হেলথ কেয়ার (রুম ৭০৪):</strong> মঙ্গলবার সন্ধ্যা ৬–৯টা<br />
+              সিরিয়াল: <strong>০১৯৮৪-৪৯৯৭০০</strong>, <strong>০১৮২৪-৭১৩২১০</strong><br />
+              • <strong>লোহাগাড়া মেটারনিটি:</strong> প্রতিদিন (মঙ্গলবার বন্ধ) • <strong>০১৯১৯-১৭৭৯৭৮</strong>
+            </div>
+          </div>
+        </details>
+      </div>
+    </aside>
+
+    <!-- =========================================================== -->
+    <!-- RIGHT WARM LINEN WORKFLOW CANVAS                            -->
+    <!-- =========================================================== -->
+    <main class="main-content" id="mainPane">
+      <div class="main-inner">
+
+        <!-- PANEL 1 (DEFAULT): BOTTOM-TO-TOP TREE WORKFLOW -->
+        <section id="tree-panel" class="panel active">
+          <div class="pane-head">
+            <h2>রোগীর ট্রি ওয়ার্কফ্লো</h2>
+            <div class="ctrl-btns">
+              <button class="small-btn" onclick="toggleAllBranches(true)">সব খুলুন</button>
+              <button class="small-btn" onclick="toggleAllBranches(false)">শুধু বর্তমান ধাপ</button>
+            </div>
+          </div>
+          <div class="tree" id="treeRoot"></div>
+        </section>
+
+        <!-- PANEL 2: ALL 31 DOCUMENTS -->
+        <section id="docs-panel" class="panel">
+          <div class="pane-head">
+            <h2>সব ডকুমেন্ট ও ছবি (৩১)</h2>
+          </div>
+
+          <div class="filter-row">
+            <button class="f-btn active" onclick="filterDocs('all', this)">সব (৩১)</button>
+            <button class="f-btn" onclick="filterDocs('prescription', this)">প্রেসক্রিপশন (৬)</button>
+            <button class="f-btn" onclick="filterDocs('usg', this)">আল্ট্রাসাউন্ড (১৫)</button>
+            <button class="f-btn" onclick="filterDocs('lab', this)">ল্যাব রিপোর্ট (৯)</button>
+            <button class="f-btn" onclick="filterDocs('doctor', this)">ডাক্তার কার্ড (১)</button>
+            <input id="docSearch" class="search-in" type="text" placeholder="খুঁজুন: Breech, CBC, TSH..." oninput="renderGallery()" />
+          </div>
+          <div class="gal-grid" id="galGrid"></div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- FLOATING POSITIVE / NEGATIVE TOOLTIP -->
+  <div class="smart-tip" id="smartTip">
+    <div class="tip-title" id="tipTitle"></div>
+    <div class="tip-range" id="tipRange"></div>
+    <div class="tip-pos" id="tipPos"></div>
+    <div class="tip-neg" id="tipNeg"></div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLB()">
+    <div class="lb-top">
+      <div>
+        <strong id="lbTitle">ছবি</strong>
+        <div id="lbMeta" style="font-size:0.82rem; color:#a6bdb4;"></div>
+      </div>
+      <div class="lb-btns">
+        <button class="lb-btn" onclick="stepLB(-1)">◀ আগেরটি</button>
+        <button class="lb-btn" onclick="stepLB(1)">পরেরটি ▶</button>
+        <button class="lb-btn" onclick="zoomLB(0.25)">জুম +</button>
+        <button class="lb-btn" onclick="zoomLB(-0.25)">জুম -</button>
+        <button class="lb-btn" onclick="rotLB()">↻ ঘোরান</button>
+        <a class="lb-btn" id="lbRaw" href="#" target="_blank">↗ মূল ছবি</a>
+        <button class="lb-btn close" onclick="closeLB()">বন্ধ করুন ✕</button>
+      </div>
+    </div>
+    <div class="lb-img-wrap"><img id="lbImg" src="" alt="" /></div>
+    <div class="lb-note" id="lbNote"></div>
+  </div>
+
+  <script>
+    const TIPS = {
+      baby_weight: {
+        title: 'শিশুর ওজন (EFBW — ১,০৫৫ গ্রাম)',
+        range: 'স্বাভাবিক মাত্রা (২৮–২৯ সপ্তাহ): ১,০০০ – ১,২৫০ গ্রাম',
+        pos: 'ভালো দিক: ১,০৫৫ গ্রাম সম্পূর্ণ স্বাভাবিক ও সুস্থ বৃদ্ধির লক্ষণ।',
+        neg: 'সতর্কতা: ৯০০ গ্রামের নিচে থাকলে বৃদ্ধি কম (IUGR), আবার খুব বেশি হলে মায়ের ডায়াবেটিস পরীক্ষা করতে হয়।'
+      },
+      baby_weight_22: {
+        title: 'শিশুর ওজন (২২ সপ্তাহ — ৪৩৫ গ্রাম)',
+        range: 'স্বাভাবিক মাত্রা (২২ সপ্তাহ): ৪০০ – ৫০০ গ্রাম',
+        pos: 'ভালো দিক: ৪৩৫ গ্রাম আদর্শ ওজন এবং সব অঙ্গের গঠন স্বাভাবিক।',
+        neg: 'সতর্কতা: ৩৫০ গ্রামের নিচে থাকলে পুষ্টি ও রক্তপ্রবাহে বাড়তি নজর দিতে হয়।'
+      },
+      fhr: {
+        title: 'শিশুর হৃদস্পন্দন (FHR — ১৫০ bpm)',
+        range: 'স্বাভাবিক মাত্রা: ১২০ – ১৬০ বিট/মিনিট',
+        pos: 'ভালো দিক: ১৫০ bpm নিয়মিত, শক্তিশালী ও সুস্থ হৃৎপিণ্ডের প্রমাণ।',
+        neg: 'সতর্কতা: ১১০-এর নিচে বা ১৭০-এর উপরে বেশিক্ষণ থাকলে জরুরি ডাক্তার দেখাতে হয়।'
+      },
+      fhr_early: {
+        title: 'প্রাথমিক হৃদস্পন্দন (৭ সপ্তাহ — ১৬০ bpm)',
+        range: 'স্বাভাবিক মাত্রা (৭–৮ সপ্তাহ): ১২০ – ১৭৫ বিট/মিনিট',
+        pos: 'ভালো দিক: ৭ সপ্তাহে ১৬০ bpm সুস্থ ও নিরাপদ গর্ভাবস্থার লক্ষণ।',
+        neg: 'সতর্কতা: ১০০-এর নিচে হলে গর্ভপাতের ঝুঁকি থাকতে পারে।'
+      },
+      breech: {
+        title: 'শিশুর অবস্থান — ব্রিচ (Breech)',
+        range: 'আদর্শ প্রসব অবস্থান (৩৬+ সপ্তাহে): Cephalic (মাথা নিচে)',
+        pos: 'ভালো দিক: ২৯–৩০ সপ্তাহে ঘোরার যথেষ্ট জায়গা থাকে; ৩৪–৩৬ সপ্তাহে বেশিরভাগ শিশু নিজেই ঘুরে যায়।',
+        neg: 'সতর্কতা: ৩৬–৩৭ সপ্তাহেও না ঘুরলে স্বাভাবিক প্রসব কঠিন হতে পারে এবং ডাক্তার সিজারিয়ান বা বিশেষ পরামর্শ দেবেন।'
+      },
+      mom_weight_bp: {
+        title: 'মায়ের ওজন (৫৫ কেজি) ও রক্তচাপ (১২০/৮০)',
+        range: 'স্বাভাবিক: পুরো গর্ভাবস্থায় ১১–১৬ কেজি বৃদ্ধি • BP ১২০/৮০-এর আশেপাশে',
+        pos: 'ভালো দিক: ৪৮ থেকে ৫৫ কেজি (+৭ কেজি) সুস্থ বৃদ্ধি এবং ১২০/৮০ আদর্শ রক্তচাপ।',
+        neg: 'সতর্কতা: BP ১৪০/৯০ বা বেশি হলে প্রি-এক্লাম্পসিয়া ঝুঁকি; হঠাৎ ১ সপ্তাহে ২+ কেজি বাড়লে শরীরে পানি জমার লক্ষণ।'
+      },
+      bp_low: {
+        title: 'মায়ের রক্তচাপ (BP ৯০/৬০ – ১০০/৬০)',
+        range: 'স্বাভাবিক গর্ভকালীন BP: ১০০/৬০ – ১২০/৮০ mmHg',
+        pos: 'ভালো দিক: ১ম ও ২য় ত্রৈমাসিকে BP সামান্য কম থাকা স্বাভাবিক এবং উচ্চ রক্তচাপের ঝুঁকি নেই।',
+        neg: 'সতর্কতা: ৯০/৬০-এর নিচে নামলে মাথা ঘোরা বা দুর্বলতা হতে পারে — পর্যাপ্ত পানি ও পুষ্টিকর খাবার দরকার।'
+      },
+      placenta_fluid: {
+        title: 'প্লাসেন্টা (পোস্টেরিয়র) ও পানি (Liquor)',
+        range: 'স্বাভাবিক: প্লাসেন্টা অস (OS) থেকে দূরে • AFI ৮ – ২৪ সেমি',
+        pos: 'ভালো দিক: পোস্টেরিয়র প্লাসেন্টা অস থেকে দূরে থাকা নিরাপদ; পানি পর্যাপ্ত থাকায় বাচ্চা সহজে নড়তে পারে।',
+        neg: 'সতর্কতা: প্লাসেন্টা নিচে (Previa) থাকলে রক্তপাতের ঝুঁকি; পানি কম (< ৮) বা খুব বেশি (> ২৪) হলে চিকিৎসা লাগে।'
+      },
+      cervix: {
+        title: 'সার্ভিক্সের দৈর্ঘ্য (৩.৫ সেমি) ও নাড়ি',
+        range: 'স্বাভাবিক সার্ভিক্স: ২.৫ সেমির বেশি • গলায় নাড়ি না থাকা',
+        pos: 'ভালো দিক: ৩.৫ সেমি শক্তিশালী সার্ভিক্স — সময়ের আগে প্রসবের ঝুঁকি কম, এবং গলায় নাড়ি পেঁচানো নেই।',
+        neg: 'সতর্কতা: ২.৫ সেমির কম হলে বিশ্রাম ও প্রজেস্টেরন সাপোর্ট প্রয়োজন হয়।'
+      },
+      hb_rbs: {
+        title: 'হিমোগ্লোবিন (১১.৮) ও সুগার (RBS ৮৬)',
+        range: 'স্বাভাবিক: Hb ≥ ১১.০ g/dL • RBS < ১৪০ mg/dL',
+        pos: 'ভালো দিক: সুগার ৮৬ সম্পূর্ণ স্বাভাবিক (ডায়াবেটিস নেই) এবং Hb ১১.৮ নিরাপদ সীমায় আছে।',
+        neg: 'সতর্কতা: Hb ১৩.১ থেকে ১১.৮-এ নেমেছে — ১১.০-এর নিচে নামলে রক্তস্বল্পতা হবে, তাই নিয়মিত FeUp ও আয়রনযুক্ত খাবার জরুরি।'
+      },
+      hb_13: {
+        title: 'হিমোগ্লোবিন (১৩.১ g/dL)',
+        range: 'স্বাভাবিক সীমা (নারী): ১২.০ – ১৫.০ g/dL',
+        pos: 'ভালো দিক: ১৩.১ দারুণ রক্তের মাত্রা, কোনো রক্তস্বল্পতা নেই।',
+        neg: 'সতর্কতা: গর্ভাবস্থা বাড়ার সাথে Hb কমতে থাকে, তাই নিয়মিত আয়রন চালিয়ে যাওয়া জরুরি।'
+      },
+      tsh: {
+        title: 'থাইরয়েড হরমোন (TSH — ১.৭১৮)',
+        range: 'গর্ভাবস্থায় আদর্শ মাত্রা: ০.৫ – ২.৫ µIU/mL',
+        pos: 'ভালো দিক: ১.৭১৮ শিশুর মস্তিষ্ক বিকাশের জন্য আদর্শ মাত্রা।',
+        neg: 'সতর্কতা: ২.৫ বা ৪.০-এর বেশি হলে হাইপোথাইরয়েডিজম হতে পারে এবং থাইরয়েড ওষুধ খেতে হয়।'
+      },
+      screening: {
+        title: 'সংক্রমণ স্ক্রিনিং (HBsAg ও VDRL)',
+        range: 'আদর্শ ফলাফল: Negative / Non-Reactive',
+        pos: 'ভালো দিক: হেপাটাইটিস-বি ও VDRL দুটোই নেগেটিভ — মা থেকে শিশুর সংক্রমণের ঝুঁকি নেই।',
+        neg: 'সতর্কতা: পজিটিভ হলে জন্মের সাথে সাথে শিশুকে বিশেষ টিকা/চিকিৎসা দিতে হয়।'
+      },
+      blood_group: {
+        title: 'রক্তের গ্রুপ — O Positive (+ve)',
+        range: 'Rh Positive (+) ঝামেলামুক্ত',
+        pos: 'ভালো দিক: Rh পজিটিভ হওয়ায় নেগেটিভ ব্লাড গ্রুপের (Anti-D) বাড়তি জটিলতা নেই।',
+        neg: 'সতর্কতা: প্রসবের সময় প্রয়োজনে O+ রক্তদাতা আগে থেকেই প্রস্তুত রাখা ভালো।'
+      },
+      urine: {
+        title: 'প্রস্রাব পরীক্ষা (Urine R/E)',
+        range: 'স্বাভাবিক: সুগার/অ্যালবুমিন Nil, ব্যাকটেরিয়া Nil, WBC ০–৫',
+        pos: 'ভালো দিক: কোনো ইনফেকশন (UTI), প্রোটিন বা সুগার নেই — কিডনি ও ব্লাডার সুস্থ।',
+        neg: 'সতর্কতা: WBC > ৫ বা ব্যাকটেরিয়া থাকলে UTI হয়; অ্যালবুমিন এলে প্রি-এক্লাম্পসিয়া চেক করতে হয়।'
+      },
+      anomaly: {
+        title: '৪ডি অ্যানোমালি স্ক্যান — অঙ্গ-প্রত্যঙ্গ',
+        range: '২০–২২ সপ্তাহে শিশুর সব প্রধান অঙ্গের পূর্ণাঙ্গ যাচাই',
+        pos: 'ভালো দিক: মাথা, মেরুদণ্ড, ৪-চেম্বার হার্ট, পেট, কিডনি ও হাত-পা সব স্বাভাবিক — কোনো জন্মগত ত্রুটি নেই।',
+        neg: 'সতর্কতা: কোনো ত্রুটি ধরা পড়লে আগে থেকেই বিশেষজ্ঞ চিকিৎসার পরিকল্পনা করতে হয়।'
+      }
+    };
+
+    const tipEl = document.getElementById('smartTip');
+    let activeTipTarget = null;
+
+    function showTip(target, cx, cy) {
+      const data = TIPS[target.dataset.tip];
+      if (!data) return;
+      document.getElementById('tipTitle').textContent = data.title;
+      document.getElementById('tipRange').textContent = data.range;
+      document.getElementById('tipPos').textContent = '✓ ' + data.pos;
+      document.getElementById('tipNeg').textContent = '! ' + data.neg;
+      tipEl.classList.add('show');
+      positionTip(cx, cy);
+    }
+
+    function positionTip(cx, cy) {
+      const pad = 12;
+      const rect = tipEl.getBoundingClientRect();
+      let left = cx + 14;
+      let top = cy - rect.height - 12;
+      if (left + rect.width > window.innerWidth - pad) left = Math.max(pad, window.innerWidth - rect.width - pad);
+      if (top < pad) top = Math.min(window.innerHeight - rect.height - pad, cy + 18);
+      tipEl.style.left = left + 'px';
+      tipEl.style.top = top + 'px';
+    }
+
+    function hideTip() { tipEl.classList.remove('show'); activeTipTarget = null; }
+
+    document.addEventListener('mouseover', e => {
+      const t = e.target.closest('[data-tip]');
+      if (t) { activeTipTarget = t; showTip(t, e.clientX, e.clientY); }
+    });
+    document.addEventListener('mousemove', e => {
+      if (activeTipTarget && tipEl.classList.contains('show')) positionTip(e.clientX, e.clientY);
+    });
+    document.addEventListener('mouseout', e => {
+      const t = e.target.closest('[data-tip]');
+      if (t && (!e.relatedTarget || !t.contains(e.relatedTarget))) hideTip();
+    });
+    document.addEventListener('click', e => {
+      const t = e.target.closest('[data-tip]');
+      if (t) { const r = t.getBoundingClientRect(); showTip(t, r.left + r.width / 2, r.top); }
+      else hideTip();
+    });
+
+    function toggleDrawer(open) {
+      document.getElementById('sidebar').classList.toggle('open', open);
+      document.getElementById('backdrop').classList.toggle('open', open);
+      document.body.style.overflow = open ? 'hidden' : '';
+    }
+
+    // Live Gestational Age & Circular SVG Ring
+    (function () {
+      const lmp = new Date('2026-05-30T00:00:00');
+      const edd = new Date('2027-03-06T00:00:00');
+      const now = new Date();
+      const d = Math.floor((now - lmp) / 86400000);
+      const w = Math.floor(d / 7), rem = d % 7;
+      const left = Math.max(0, Math.ceil((edd - now) / 86400000));
+      const pct = Math.min(100, Math.max(5, Math.round((d / 280) * 100)));
+      const bn = n => String(n).replace(/\d/g, x => '০১২৩৪৫৬৭৮৯'[x]);
+
+      const circ = 2 * Math.PI * 33;
+      document.getElementById('ringFg').setAttribute('stroke-dasharray', circ.toFixed(1));
+      document.getElementById('ringFg').setAttribute('stroke-dashoffset', (circ * (1 - pct / 100)).toFixed(1));
+      document.getElementById('ringPct').textContent = bn(pct) + '%';
+      document.getElementById('ga-now').textContent = `${bn(w)} সপ্তাহ ${bn(rem)} দিন`;
+      document.getElementById('ga-left').textContent = `প্রসব: ৩–১৩ মার্চ ২০২৭ • বাকি ~${bn(left)} দিন`;
+      document.getElementById('mob-ga').textContent = `${bn(w)} সপ্তাহ ${bn(rem)} দিন • বাকি ~${bn(left)} দিন`;
+    })();
+
+    const DOCS = [
+      { file: 'IMG_3577.jpg', date: '১৫/১২/২০২৬', cat: 'prescription', title: 'প্রেসক্রিপশন #৬ (বর্তমান)', note: 'ওজন ৫৫ কেজি, Ht ৩২ সপ্তাহ, FM/FHS (+), ব্রিচ নোট। ওষুধ: FeUp, Coralcal DX, Exium, Neurogen, Fenofex, Renova XR, Safyron।' },
+      { file: 'IMG_3579.jpg', date: '১৫/১২/২০২৬', cat: 'usg', title: 'USG রিপোর্ট (২৮w ৬d)', note: 'একটি সুস্থ শিশু, FHR ১৫০ bpm, ওজন ১,০৫৫ গ্রাম, পোস্টেরিয়র প্লাসেন্টা, পানি পর্যাপ্ত, অবস্থান: ব্রিচ, EDD ০৩/০৩/২০২৭।' },
+      { file: 'IMG_3580.jpg', date: '১৫/১২/২০২৬', cat: 'usg', title: 'USG স্ক্যান প্লেট (১৫ ডিসে.)', note: 'BPD ৭.১৮ সেমি, FL ৫.৪৮ সেমি, AC ২১.১৪ সেমি, EFW ১০৫৫ গ্রাম, FHR ১৫০ bpm।' },
+      { file: 'IMG_3578.jpg', date: 'ডাক্তার কার্ড', cat: 'doctor', title: 'ডাঃ আরশিয়া মিলির চেম্বার কার্ড', note: 'এপিক হেলথ কেয়ার (রুম ৭০৪, মঙ্গলবার ৬–৯টা, ০১৯৮৪-৪৯৯৭০০) ও লোহাগাড়া মেটারনিটি (০১৯১৯-১৭৭৯৭৮)।' },
+      { file: 'IMG_3576.jpg', date: '০১/১২/২০২৬', cat: 'prescription', title: 'প্রেসক্রিপশন #৫ (২৮ সপ্তাহ)', note: 'ওজন ৫৪ কেজি, BP ১২০/৮০, Ht ২৮ সপ্তাহ, FM/FHS (+)। ওষুধ: FeUp, Coralcal DX, Exium, Algin 50, Milk of Magnesia।' },
+      { file: 'IMG_2808.jpg', date: '০১/১১/২০২৬', cat: 'usg', title: '৪ডি অ্যানোমালি রিপোর্ট (পাতা ১)', note: '২২ সপ্তাহ, FHR ১৪২ bpm, AFI ১২.৩ সেমি, পোস্টেরিয়র প্লাসেন্টা, EFBW ৪৩৫ গ্রাম, সার্ভিক্স ৩.৫ সেমি, গলায় নাড়ি নেই।' },
+      { file: 'IMG_2809.jpg', date: '০১/১১/২০২৬', cat: 'usg', title: '৪ডি অ্যানোমালি রিপোর্ট (পাতা ২)', note: 'মাথা, মেরুদণ্ড, ৪-চেম্বার হৃৎপিণ্ড, পেট, কিডনি ও হাত-পা সম্পূর্ণ স্বাভাবিক। কোনো জন্মগত ত্রুটি নেই।' },
+      { file: 'IMG_2810.jpg', date: '০১/১১/২০২৬', cat: 'usg', title: '৪ডি স্ক্যান — BPD, FL ও সার্ভিক্স', note: 'BPD ৫.২২ সেমি, FL ৩.৭৫ সেমি, সার্ভিক্স ৩.৫৯ সেমি, পোস্টেরিয়র প্লাসেন্টা।' },
+      { file: 'IMG_2811.jpg', date: '০১/১১/২০২৬', cat: 'usg', title: '৪ডি স্ক্যান — AC ও মেরুদণ্ড', note: 'AC ১৬.০৯ সেমি, EFW ৪৩৫ গ্রাম, মেরুদণ্ডের স্বাভাবিক গঠন।' },
+      { file: 'IMG_2813.jpg', date: '০১/১১/২০২৬', cat: 'usg', title: '৪ডি স্ক্যান — নাকের হাড় ও মস্তিষ্ক', note: 'নাকের হাড় (NB) দৃশ্যমান, সেরেবেলাম ২.৩৪ সেমি — স্বাভাবিক।' },
+      { file: 'IMG_2814.jpg', date: '০১/১১/২০২৬', cat: 'usg', title: '৪ডি স্ক্যান — মুখ ও হাত', note: 'শিশুর মুখ ও হাতের স্বাভাবিক গঠন।' },
+      { file: 'IMG_2815.jpg', date: '০১/১১/২০২৬', cat: 'usg', title: '৪ডি স্ক্যান — পা ও কিডনি', note: 'শিশুর পা ও উভয় কিডনির স্বাভাবিক গঠন।' },
+      { file: 'IMG_2816.jpg', date: '০১/১১/২০২৬', cat: 'usg', title: '৪ডি স্ক্যান — হৃদস্পন্দন ১৪২ bpm', note: 'ভেন্ট্রিকুলার FHR ১৪২ bpm ও ৪-চেম্বার হার্ট কালার ডপলার।' },
+      { file: 'IMG_2817.jpg', date: '০১/১১/২০২৬', cat: 'usg', title: '৪ডি স্ক্যান — নাড়ির রক্তপ্রবাহ', note: 'Umbilical artery Doppler: PI ১.৬০, RI ০.৭৬ — স্বাভাবিক রক্তপ্রবাহ।' },
+      { file: 'IMG_2818.jpg', date: '০১/১১/২০২৬', cat: 'usg', title: '৪ডি স্ক্যান — পানি (AFI ১২.৩৯)', note: '৪ কোয়াড্রেন্ট AFI মোট ১২.৩৯ সেমি — পর্যাপ্ত।' },
+      { file: 'IMG_2819.jpg', date: '০১/১১/২০২৬', cat: 'usg', title: '৪ডি স্ক্যান — শিশুর শরীরের ভিউ', note: '২২ সপ্তাহে শিশুর হাত-পা ও শরীরের স্পষ্ট আল্ট্রাসাউন্ড ভিউ।' },
+      { file: 'IMG_3571.jpg', date: '১৩/১০/২০২৬', cat: 'lab', title: 'Urine R/E (ফলো-আপ)', note: 'অ্যালবুমিন/সুগার/ব্যাকটেরিয়া Nil, WBC ৩–৫/HPF — সংক্রমণ নেই।' },
+      { file: 'IMG_3575.jpg', date: '১৫/০৯/২০২৬', cat: 'prescription', title: 'প্রেসক্রিপশন #৪ (১৬ সপ্তাহ)', note: 'ওজন ৪৮ কেজি, BP ১০০/৮০, Ht ১৬ সপ্তাহ। ওষুধ: Zox 500, FeUp, Coralcal DX, Exium, Pyridox।' },
+      { file: 'IMG_3568.jpg', date: '১৫/০৯/২০২৬', cat: 'lab', title: 'রক্তের গ্রুপ (O Positive)', note: 'রক্তের গ্রুপ: O Positive (+ve) — পুনঃযাচাইকৃত।' },
+      { file: 'IMG_3570.jpg', date: '১৫/০৯/২০২৬', cat: 'lab', title: 'রক্তের CBC (১৫/০৯/২০২৬)', note: 'হিমোগ্লোবিন ১১.৮ g/dL, WBC ৬.২০, Platelet ২৪৭, ESR ২৫ mm।' },
+      { file: 'IMG_3569.jpg', date: '১৫/০৯/২০২৬', cat: 'lab', title: 'ব্লাড সুগার RBS (৮৬)', note: 'র‍্যান্ডম প্লাজমা গ্লুকোজ ৮৬ mg/dL (৪.৭৮ mmol/L) — স্বাভাবিক।' },
+      { file: 'IMG_3565.jpg', date: '১৫/০৯/২০২৬', cat: 'lab', title: 'Urine R/E (১৫/০৯/২০২৬)', note: 'Clear, Sugar/Albumin Nil, WBC ১–২/HPF, ব্যাকটেরিয়া Nil — স্বাভাবিক।' },
+      { file: 'IMG_3566.jpg', date: '১৫/০৯/২০২৬', cat: 'lab', title: 'HBsAg (নেগেটিভ)', note: 'হেপাটাইটিস বি (HBsAg) — Negative।' },
+      { file: 'IMG_3567.jpg', date: '১৫/০৯/২০২৬', cat: 'lab', title: 'VDRL (নন-রিয়্যাক্টিভ)', note: 'VDRL (Qualitative) — Non-Reactive।' },
+      { file: 'IMG_3574.jpg', date: '০১/০৯/২০২৬', cat: 'prescription', title: 'প্রেসক্রিপশন #৩ (১২ সপ্তাহ)', note: 'ওজন ৪৬.৮ কেজি, BP ১০০/৬০, Ht ১২ সপ্তাহ। ওষুধ: Prenaid CI, Coralcal DX, Pyridox, Exium, Lulizole Cream।' },
+      { file: 'IMG_3563.jpg', date: '২৮/০৭/২০২৬', cat: 'usg', title: 'আর্লি USG রিপোর্ট (৭w ৩d)', note: 'সূর্যের আলো ক্লিনিক (ডাঃ লোনা দাস): ৭ সপ্তাহ ৩ দিন, CRL ১.২৫ সেমি, FHR ১৬০ bpm, EDD ১৩/০৩/২০২৭।' },
+      { file: 'IMG_3562.jpg', date: '২৮/০৭/২০২৬', cat: 'usg', title: 'আর্লি USG স্ক্যান (৭w ৩d)', note: '৭ সপ্তাহ ৩ দিনের প্রথম আল্ট্রাসাউন্ড ছবি ও হার্টবিট গ্রাফ (১৬০ bpm)।' },
+      { file: 'IMG_3573.jpg', date: '১৪/০৭/২০২৬', cat: 'prescription', title: 'প্রেসক্রিপশন #২ (প্রথম ANC)', note: 'ওজন ৪৮ কেজি, BP ৯০/৬০। ওষুধ: Folistar 5mg, Pyridox/Paloxi, Exium ও ২৮ জুলাই Progest 10mg।' },
+      { file: 'IMG_3564.jpg', date: '১৪/০৭/২০২৬', cat: 'lab', title: 'রক্তের CBC (১৪/০৭/২০২৬)', note: 'হিমোগ্লোবিন ১৩.১ g/dL, WBC ৮.৭৯, Platelet ২৪৮, ESR ১৫ mm — স্বাভাবিক।' },
+      { file: 'IMG_3572.jpg', date: '১৬/০৬/২০২৬', cat: 'prescription', title: 'প্রেসক্রিপশন #১ (প্রথম ভিজিট)', note: 'LMP ৩০/০৫/২০২৬, ওজন ৪৮ কেজি। বমি/বমি ভাবের চিকিৎসা ও Folistar 5mg শুরু।' },
+      { file: 'IMG_3561.jpg', date: '১৬/০৬/২০২৬', cat: 'lab', title: 'থাইরয়েড TSH (১.৭১৮)', note: 'TSH ১.৭১৮ µIU/mL (স্বাভাবিক: ০.৫৫–৪.৭৮) — গর্ভাবস্থার জন্য আদর্শ।' }
+    ];
+
+    const DOC_MAP = Object.fromEntries(DOCS.map(d => [d.file, d]));
+
+    const TREE_NODES = [
+      {
+        divider: { text: 'তৃতীয় ত্রৈমাসিক (২৮ – ৪০ সপ্তাহ) • বর্তমান পর্যায়', cls: 'tri-3' },
+        id: 'n9',
+        isCurrent: true,
+        date: 'বর্তমান ও সর্বশেষ ধাপ • ১৫ ডিসেম্বর ২০২৬',
+        title: 'ধাপ ৯: ৩য় ত্রৈমাসিক চেকআপ ও আল্ট্রাসাউন্ড',
+        chips: [
+          { text: '২৮ সপ্তাহ ৬ দিন (USG)', cls: 'pink' },
+          { text: '১,০৫৫ গ্রাম', cls: 'green' },
+          { text: 'ব্রিচ পজিশন', cls: 'amber' },
+          { text: '৪টি ছবি', cls: 'blue' }
+        ],
+        vitals: [
+          { k: 'মায়ের ওজন', v: '৫৫ কেজি (+১ কেজি)', cls: 'good', tip: 'mom_weight_bp' },
+          { k: 'শিশুর ওজন (EFBW)', v: '১,০৫৫ গ্রাম (~১.০৬ কেজি)', cls: 'good', tip: 'baby_weight' },
+          { k: 'হৃদস্পন্দন (FHR)', v: '১৫০ বিট/মিনিট (নিয়মিত)', cls: 'good', tip: 'fhr' },
+          { k: 'শিশুর অবস্থান', v: 'ব্রিচ (৩৪–৩৬ সপ্তাহে ঘোরার সম্ভাবনা)', cls: 'warn', tip: 'breech' },
+          { k: 'প্লাসেন্টা ও পানি', v: 'পোস্টেরিয়র, অস থেকে দূরে • পানি পর্যাপ্ত', cls: 'good', tip: 'placenta_fluid' },
+          { k: 'সম্ভাব্য প্রসব (EDD)', v: '০৩ মার্চ ২০২৭ (USG অনুযায়ী)', cls: '' },
+          { k: 'উপসর্গ', v: 'সর্দি-কাশি (Rhinitis) • FM (+) ও FHS (+)', cls: '' }
+        ],
+        todos: {
+          doList: [
+            'প্রতিদিন খাবার পর বাচ্চার নড়াচড়া (Kick Count) খেয়াল রাখুন (২ ঘণ্টায় অন্তত ১০ বার স্বাভাবিক)।',
+            'সবসময় বাম কাতে (Left Side) ঘুমানোর অভ্যাস করান এবং পা ও পিঠের নিচে বালিশ দিন।',
+            'আয়রন (FeUp দুপুরে) ও ক্যালসিয়াম (Coralcal DX রাতে) আলাদা সময়ে নিয়মিত খাওয়ান।',
+            'দিনে ৮–১০ গ্লাস নিরাপদ পানি পান করান ও ২–৩ ঘণ্টা পরপর অল্প অল্প করে খাবার দিন।',
+            'সকালে বা বিকেলে ১৫–২০ মিনিট হালকা হাঁটাচলা এবং দিনে ১–২ ঘণ্টা বিশ্রাম নিশ্চিত করুন।',
+            'পরবর্তী ফলো-আপ আল্ট্রাসাউন্ডে (জানুয়ারির শুরুতে) বাচ্চার ব্রিচ অবস্থান আবার যাচাই করুন।'
+          ],
+          dontList: [
+            'ভারী জিনিস তোলা, দীর্ঘক্ষণ দাঁড়িয়ে থাকা বা অতিরিক্ত ক্লান্তিকর কাজ একদম করবেন না।',
+            'চিত হয়ে (পিঠের ওপর ভর দিয়ে) বেশিক্ষণ শুয়ে থাকবেন না — এতে বাচ্চার রক্তপ্রবাহ কমে।',
+            'ডাক্তারের পরামর্শ ছাড়া কোনো ব্যথানাশক, সর্দি বা গ্যাস্ট্রিকের ওষুধ খাওয়াবেন না।',
+            'দীর্ঘ সময় খালি পেটে বা উপোস থাকবেন না (এতে গ্যাস্ট্রিক ও দুর্বলতা বাড়ে)।',
+            'ধুলাবালি, ঠান্ডা বাতাস ও ধূমপানের ধোঁয়া এড়িয়ে চলুন (সর্দি/অ্যালার্জি থাকায়)।',
+            'ঝুঁকিপূর্ণ ও ঝাঁকুনিযুক্ত লম্বা ভ্রমণ এড়িয়ে চলুন।'
+          ]
+        },
+        foods: {
+          goodList: [
+            'আয়রন ও রক্ত বাড়াতে: ডিম, কলিজা (পরিমিত), লাল শাক, পালং শাক, কচু শাক, ডাল, খেজুর ও বেদানা।',
+            'ভিটামিন সি (আয়রন শোষণে সাহায্য করে): লেবু, কমলা, মাল্টা, পেয়ারা ও আমলকী।',
+            'ক্যালসিয়াম ও হাড় গঠনে: দুধ, টক দই, ছানা, ছোট মাছ (কাঁটাসহ) ও তিল।',
+            'প্রোটিন ও শিশুর ওজন বাড়াতে: দেশি মাছ, মুরগির মাংস, ডাল, বাদাম (কাঠবাদাম/আখরোট) ও ছোলা।',
+            'কোষ্ঠকাঠিন্য ও গ্যাস্ট্রিক কমাতে: পাকা কলা, আপেল, ওটস, ইসবগুলের ভুসি ও পর্যাপ্ত পানি।'
+          ],
+          badList: [
+            'অতিরিক্ত তেল-ঝাল-মসলা ও ভাজাপোড়া (৩য় ত্রৈমাসিকে তীব্র গ্যাস্ট্রিক ও বুক জ্বালাপোড়া বাড়ায়)।',
+            'আধা-সেদ্ধ ডিম, কাঁচা বা আধসিদ্ধ মাংস ও অপাস্তুরিত দুধ (সংক্রমণের ঝুঁকি)।',
+            'কাঁচা পেঁপে ও অতিরিক্ত আনারস (জরায়ুতে সংকোচন ঘটাতে পারে)।',
+            'অতিরিক্ত চা-কফি (দিনে ১ কাপের বেশি নয় — আয়রন শোষণ কমিয়ে দেয়)।',
+            'কোল্ড ড্রিংকস, প্যাকেটজাত জুস, অতিরিক্ত চিনি ও ফাস্টফুড (অস্বাস্থ্যকর ওজন ও সুগার বাড়ায়)।',
+            'রাস্তার খোলা ও বাসি খাবার (আগেও পাতলা পায়খানা হয়েছিল, তাই খুব সাবধান থাকুন)।'
+          ]
+        },
+        meds: [
+          { name: 'Tab. FeUp', dose: '০+১+০ (দুপুরে ভরা পেটে)', why: 'আয়রন সাপ্লিমেন্ট — চলবে' },
+          { name: 'Tab. Coralcal DX', dose: '০+০+১ (রাতে ভরা পেটে)', why: 'ক্যালসিয়াম ও ভিটামিন ডি৩ — চলবে' },
+          { name: 'Tab. Exium MUPS (20)', dose: '১+০+১ (খালি পেটে)', why: 'গ্যাস্ট্রিক নিয়ন্ত্রণ — চলবে' },
+          { name: 'Tab. Safyron (10)', dose: '১+০+১ (সকাল-রাত)', why: 'গর্ভরক্ষা ও জরায়ু স্থিতিশীল রাখতে — চলবে' },
+          { name: 'Tab. Neurogen', dose: '১+০+১ (১ মাস)', why: 'ভিটামিন বি-কমপ্লেক্স সাপোর্ট' },
+          { name: 'Tab. Fenofex (120)', dose: '০+০+১ (৭ দিন)', why: 'সর্দি ও অ্যালার্জির জন্য', short: true },
+          { name: 'Tab. Renova XR', dose: '১+০+১ (৫ দিন)', why: 'জ্বর/ব্যথা কমাতে', short: true }
+        ],
+        images: ['IMG_3577.jpg', 'IMG_3579.jpg', 'IMG_3580.jpg', 'IMG_3578.jpg']
+      },
+      {
+        id: 'n8',
+        date: '১ ডিসেম্বর ২০২৬',
+        title: 'ধাপ ৮: ২৮ সপ্তাহের নিয়মিত চেকআপ',
+        chips: [
+          { text: 'ওজন ৫৪ কেজি', cls: 'green' },
+          { text: 'BP ১২০/৮০ স্বাভাবিক', cls: 'green' },
+          { text: '১টি ছবি', cls: 'blue' }
+        ],
+        vitals: [
+          { k: 'মায়ের ওজন', v: '৫৪ কেজি (সুস্থ বৃদ্ধি)', cls: 'good', tip: 'mom_weight_bp' },
+          { k: 'রক্তচাপ (BP)', v: '১২০/৮০ mmHg (আদর্শ)', cls: 'good', tip: 'mom_weight_bp' },
+          { k: 'জরায়ুর উচ্চতা', v: '২৮ সপ্তাহ • FM (+) ও FHS (+)', cls: 'good', tip: 'fhr' },
+          { k: 'পরামর্শ', v: 'পরবর্তী আল্ট্রাসাউন্ড (USG Pregnancy Profile)', cls: '' }
+        ],
+        meds: [
+          { name: 'Tab. FeUp + Coralcal DX + Exium', dose: 'নিয়মিত রুটিন', why: 'আয়রন (দুপুর), ক্যালসিয়াম (রাত), গ্যাস্ট্রিক (খালি পেটে)' },
+          { name: 'Tab. Algin (50 mg)', dose: '১+০+১ (৭ দিন, ব্যথা হলে)', why: 'পেটে খিঁচুনি/ব্যথা কমাতে', short: true },
+          { name: 'Syp. Milk of Magnesia', dose: 'রাতে ৩ চা চামচ (প্রয়োজনে)', why: 'কোষ্ঠকাঠিন্য (কষা) হলে', short: true }
+        ],
+        images: ['IMG_3576.jpg']
+      },
+      {
+        divider: { text: 'দ্বিতীয় ত্রৈমাসিক (১৩ – ২৭ সপ্তাহ) • সম্পন্ন', cls: '' },
+        id: 'n7',
+        date: '১ নভেম্বর ২০২৬',
+        title: 'ধাপ ৭: ২২ সপ্তাহের ৪ডি অ্যানোমালি স্ক্যান',
+        chips: [
+          { text: 'কোনো জন্মগত ত্রুটি নেই', cls: 'green' },
+          { text: 'ওজন ৪৩৫ গ্রাম', cls: 'blue' },
+          { text: '১১টি ছবি', cls: 'blue' }
+        ],
+        vitals: [
+          { k: 'শিশুর বয়স ও ওজন', v: '২২ সপ্তাহ • ৪৩৫ গ্রাম', cls: 'good', tip: 'baby_weight_22' },
+          { k: 'হৃদস্পন্দন (FHR)', v: '১৪২ বিট/মিনিট (৪ চেম্বার স্বাভাবিক)', cls: 'good', tip: 'fhr' },
+          { k: 'পানি (AFI) ও সার্ভিক্স', v: 'AFI ১২.৩ সেমি • সার্ভিক্স ৩.৫ সেমি', cls: 'good', tip: 'cervix' },
+          { k: 'মাথা, মেরুদণ্ড, কিডনি, হাত-পা', v: 'সব অঙ্গ-প্রত্যঙ্গ সম্পূর্ণ স্বাভাবিক', cls: 'good', tip: 'anomaly' },
+          { k: 'নাড়ি ও প্লাসেন্টা', v: 'গলায় নাড়ি নেই • পোস্টেরিয়র প্লাসেন্টা', cls: 'good', tip: 'placenta_fluid' }
+        ],
+        meds: [],
+        images: ['IMG_2808.jpg','IMG_2809.jpg','IMG_2810.jpg','IMG_2811.jpg','IMG_2813.jpg','IMG_2814.jpg','IMG_2815.jpg','IMG_2816.jpg','IMG_2817.jpg','IMG_2818.jpg','IMG_2819.jpg']
+      },
+      {
+        id: 'n6',
+        date: '১৩ অক্টোবর ২০২৬',
+        title: 'ধাপ ৬: প্রস্রাব পরীক্ষা ফলো-আপ (Urine R/E)',
+        chips: [
+          { text: 'সংক্রমণ নেই', cls: 'green' },
+          { text: '১টি ছবি', cls: 'blue' }
+        ],
+        vitals: [
+          { k: 'অ্যালবুমিন ও সুগার', v: 'Nil (নেই)', cls: 'good', tip: 'urine' },
+          { k: 'ব্যাকটেরিয়া ও নাইট্রাইট', v: 'Nil / Negative', cls: 'good', tip: 'urine' },
+          { k: 'WBC ও Epithelial', v: 'WBC ৩–৫/HPF • Epithelial ১০–২০/HPF', cls: '', tip: 'urine' }
+        ],
+        meds: [],
+        images: ['IMG_3571.jpg']
+      },
+      {
+        id: 'n5',
+        date: '১৫–১৬ সেপ্টেম্বর ২০২৬',
+        title: 'ধাপ ৫: ১৬ সপ্তাহের চেকআপ ও সম্পূর্ণ ল্যাব প্যানেল',
+        chips: [
+          { text: 'রক্তের গ্রুপ: O+', cls: 'pink' },
+          { text: 'Hb ১১.৮ • RBS ৮৬', cls: 'green' },
+          { text: '৭টি ছবি', cls: 'blue' }
+        ],
+        vitals: [
+          { k: 'ওজন ও রক্তচাপ', v: '৪৮ কেজি • BP ১০০/৮০ • Ht ১৬ সপ্তাহ', cls: 'good', tip: 'mom_weight_bp' },
+          { k: 'রক্তের গ্রুপ', v: 'O Positive (+ve)', cls: 'good', tip: 'blood_group' },
+          { k: 'হিমোগ্লোবিন (CBC)', v: '১১.৮ g/dL (Platelet ২৪৭, WBC ৬.২০)', cls: '', tip: 'hb_rbs' },
+          { k: 'ব্লাড সুগার (RBS)', v: '৮৬ mg/dL (৪.৭৮ mmol/L) — স্বাভাবিক', cls: 'good', tip: 'hb_rbs' },
+          { k: 'HBsAg ও VDRL', v: 'Negative ও Non-Reactive', cls: 'good', tip: 'screening' },
+          { k: 'Urine R/E', v: 'সম্পূর্ণ স্বাভাবিক (WBC ১–২/HPF)', cls: 'good', tip: 'urine' }
+        ],
+        meds: [
+          { name: 'Tab. Zox (500 mg)', dose: '১+০+১ (৩ দিন)', why: 'পাতলা পায়খানার জন্য', short: true },
+          { name: 'Tab. FeUp + Coralcal DX', dose: 'দুপুর ও রাতে ভরা পেটে', why: 'আয়রন ও ক্যালসিয়াম শুরু' },
+          { name: 'Tab. Exium + Pyridox', dose: 'খালি পেটে', why: 'গ্যাস্ট্রিক ও বমির জন্য' }
+        ],
+        images: ['IMG_3575.jpg','IMG_3568.jpg','IMG_3570.jpg','IMG_3569.jpg','IMG_3565.jpg','IMG_3566.jpg','IMG_3567.jpg']
+      },
+      {
+        divider: { text: 'প্রথম ত্রৈমাসিক (১ – ১২ সপ্তাহ) • সম্পন্ন', cls: '' },
+        id: 'n4',
+        date: '১ সেপ্টেম্বর ২০২৬',
+        title: 'ধাপ ৪: ১২ সপ্তাহের চেকআপ (১ম ত্রৈমাসিক শেষ)',
+        chips: [
+          { text: 'ওজন ৪৬.৮ কেজি', cls: '' },
+          { text: 'BP ১০০/৬০', cls: 'green' },
+          { text: '১টি ছবি', cls: 'blue' }
+        ],
+        vitals: [
+          { k: 'ওজন ও BP', v: '৪৬.৮ কেজি • ১০০/৬০ mmHg', cls: '', tip: 'bp_low' },
+          { k: 'জরায়ুর উচ্চতা', v: '১২ সপ্তাহ (তলপেটে হালকা ব্যথা ও মাথাব্যথা)', cls: '' },
+          { k: 'টেস্ট অ্যাডভাইস', v: 'CBC, HBsAg, RBS, Urine R/E, VDRL, Blood Group ও Anomaly Scan', cls: '' }
+        ],
+        meds: [
+          { name: 'Cap. Prenaid CI', dose: '০+১+০', why: 'গর্ভকালীন মাল্টিভিটামিন' },
+          { name: 'Tab. Coralcal DX', dose: '১+০+১ ভরা পেটে', why: 'ক্যালসিয়াম ও ভিটামিন ডি৩' },
+          { name: 'Tab. Pyridox + Exium MUPS 20', dose: 'খালি পেটে', why: 'বমি ও গ্যাস্ট্রিক' },
+          { name: 'Lulizole Cream 1%', dose: 'রাতে ২ বার', why: 'ত্বকের চুলকানি/ফাঙ্গাল ইনফেকশনে', short: true }
+        ],
+        images: ['IMG_3574.jpg']
+      },
+      {
+        id: 'n3',
+        date: '২৮ জুলাই ২০২৬',
+        title: 'ধাপ ৩: প্রথম আল্ট্রাসাউন্ড — প্রথম হৃদস্পন্দন',
+        chips: [
+          { text: '৭ সপ্তাহ ৩ দিন', cls: 'green' },
+          { text: 'FHR ১৬০ bpm', cls: 'pink' },
+          { text: '২টি ছবি', cls: 'blue' }
+        ],
+        vitals: [
+          { k: 'ক্লিনিক ও ডাক্তার', v: 'সূর্যের আলো ক্লিনিক — ডাঃ লোনা দাস', cls: '' },
+          { k: 'শিশুর বয়স ও দৈর্ঘ্য', v: '৭ সপ্তাহ ৩ দিন • CRL ১.২৫ সেমি', cls: 'good' },
+          { k: 'হৃদস্পন্দন (FHR)', v: '১৬০ বিট/মিনিট (সুস্থ ও নিয়মিত)', cls: 'good', tip: 'fhr_early' },
+          { k: 'EDD', v: '১৩ মার্চ ২০২৭ (±৭ দিন)', cls: '' }
+        ],
+        meds: [],
+        images: ['IMG_3563.jpg', 'IMG_3562.jpg']
+      },
+      {
+        id: 'n2',
+        date: '১৪ জুলাই ২০২৬',
+        title: 'ধাপ ২: প্রথম ANC ভিজিট ও রক্তের CBC',
+        chips: [
+          { text: 'Hb ১৩.১ স্বাভাবিক', cls: 'green' },
+          { text: 'BP ৯০/৬০', cls: '' },
+          { text: '২টি ছবি', cls: 'blue' }
+        ],
+        vitals: [
+          { k: 'ওজন ও রক্তচাপ', v: '৪৮ কেজি • BP ৯০/৬০ mmHg', cls: '', tip: 'bp_low' },
+          { k: 'হিমোগ্লোবিন (CBC)', v: '১৩.১ g/dL (খুবই ভালো)', cls: 'good', tip: 'hb_13' },
+          { k: 'WBC / Platelet / ESR', v: '৮.৭৯ / ২৪৮ / ১৫ mm — স্বাভাবিক', cls: 'good' }
+        ],
+        meds: [
+          { name: 'Tab. Folistar (5 mg)', dose: '০+১+০ ভরা পেটে', why: 'ফলিক অ্যাসিড (শিশুর মস্তিষ্ক গঠনে)' },
+          { name: 'Tab. Pyridox / Paloxi + Exium', dose: 'খালি পেটে', why: 'বমি ও গ্যাস্ট্রিক কমাতে' },
+          { name: 'Tab. Progest (10 mg)', dose: '১+০+১ (২৮ জুলাই যোগ হয়)', why: 'প্রজেস্টেরন সাপোর্ট' }
+        ],
+        images: ['IMG_3573.jpg', 'IMG_3564.jpg']
+      },
+      {
+        id: 'n1',
+        isRoot: true,
+        date: 'শুরু • ১৬–১৭ জুন ২০২৬',
+        title: 'ধাপ ১: প্রথম ডাক্তার দেখানো ও থাইরয়েড (TSH)',
+        chips: [
+          { text: 'LMP: ৩০ মে ২০২৬', cls: 'pink' },
+          { text: 'TSH ১.৭১৮ আদর্শ', cls: 'green' },
+          { text: '২টি ছবি', cls: 'blue' }
+        ],
+        vitals: [
+          { k: 'শেষ মাসিক (LMP)', v: '৩০ মে ২০২৬ • ওজন ৪৮ কেজি', cls: '' },
+          { k: 'উপসর্গ', v: 'বমি ভাব, বমি, তলপেটে ব্যথা', cls: '' },
+          { k: 'থাইরয়েড (Serum TSH)', v: '১.৭১৮ µIU/mL (আদর্শ ও স্বাভাবিক)', cls: 'good', tip: 'tsh' }
+        ],
+        meds: [
+          { name: 'Tab. Folistar (5 mg)', dose: '০+১+০ ভরা পেটে', why: 'ফলিক অ্যাসিড শুরু' },
+          { name: 'Tab. Exium MUPS + Pyridox', dose: 'খালি পেটে', why: 'গ্যাস্ট্রিক ও বমির জন্য' },
+          { name: 'Cap. Alneed Gold + E-Cap 200', dose: 'দৈনিক ১টি', why: 'প্রাথমিক সাপোর্ট' }
+        ],
+        images: ['IMG_3572.jpg', 'IMG_3561.jpg']
+      }
+    ];
+
+    function renderTree() {
+      const root = document.getElementById('treeRoot');
+      root.innerHTML = '';
+      TREE_NODES.forEach(node => {
+        if (node.divider) {
+          const div = document.createElement('div');
+          div.className = 'tri-divider ' + (node.divider.cls || '');
+          div.innerHTML = `<span>${node.divider.text}</span>`;
+          root.appendChild(div);
+        }
+
+        const art = document.createElement('article');
+        art.className = 'branch' + (node.isCurrent ? ' is-current open' : '') + (node.isRoot ? ' is-root' : '');
+        art.id = node.id;
+
+        const hasMeds = node.meds && node.meds.length > 0;
+        const hasTodos = Boolean(node.todos);
+        const hasFoods = Boolean(node.foods);
+
+        const chipsHtml = node.chips.map(c => `<span class="chip ${c.cls}">${c.text}</span>`).join('');
+        const vitalsHtml = `
+          <div class="metric-table">
+            ${node.vitals.map(v => `
+              <div class="m-row ${v.cls || ''}" ${v.tip ? `data-tip="${v.tip}"` : ''}>
+                <div class="m-left"><span class="status-dot"></span><span>${v.k}</span></div>
+                <div class="m-right"><span>${v.v}</span>${v.tip ? '<span class="m-info">ⓘ</span>' : ''}</div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+
+        const medsHtml = hasMeds ? `
+          <div class="med-list">
+            ${node.meds.map(m => `
+              <div class="med-item ${m.short ? 'short' : ''}">
+                <div class="med-name">${m.name}</div>
+                <div class="med-dose">${m.dose}</div>
+                <div class="med-why">${m.why}</div>
+              </div>
+            `).join('')}
+          </div>
+        ` : '';
+
+        const todosHtml = hasTodos ? `
+          <div class="dual-grid">
+            <div class="dual-card do-box">
+              <h4>করণীয় (To-Dos)</h4>
+              <ul>${node.todos.doList.map(x => `<li>${x}</li>`).join('')}</ul>
+            </div>
+            <div class="dual-card dont-box">
+              <h4>বর্জনীয় (Not-To-Dos)</h4>
+              <ul>${node.todos.dontList.map(x => `<li>${x}</li>`).join('')}</ul>
+            </div>
+          </div>
+        ` : '';
+
+        const foodsHtml = hasFoods ? `
+          <div class="dual-grid">
+            <div class="dual-card do-box">
+              <h4>উপকারী খাবার</h4>
+              <ul>${node.foods.goodList.map(x => `<li>${x}</li>`).join('')}</ul>
+            </div>
+            <div class="dual-card dont-box">
+              <h4>এড়িয়ে চলার খাবার</h4>
+              <ul>${node.foods.badList.map(x => `<li>${x}</li>`).join('')}</ul>
+            </div>
+          </div>
+        ` : '';
+
+        const imgsHtml = `
+          <div class="thumbs">
+            ${node.images.map(f => `
+              <button class="thumb" onclick="openLB('${f}')">
+                <img src="documents/${f}" alt="${DOC_MAP[f].title}" loading="lazy" />
+                <div class="thumb-cap">${DOC_MAP[f].title}</div>
+              </button>
+            `).join('')}
+          </div>
+        `;
+
+        art.innerHTML = `
+          <button class="branch-head" onclick="toggleBranch('${node.id}')">
+            <div>
+              <div class="branch-date">${node.date}</div>
+              <div class="branch-title">${node.title}</div>
+              <div class="chip-row">${chipsHtml}</div>
+            </div>
+            <span class="expand-pill">${node.isCurrent ? 'সংক্ষিপ্ত ▴' : 'বিস্তারিত ▾'}</span>
+          </button>
+
+          <div class="branch-body">
+            <div class="sub-tabs">
+              <button class="sub-tab active" onclick="switchSub('${node.id}', 'vitals', this)">মূল তথ্য ও রিপোর্ট</button>
+              ${hasMeds ? `<button class="sub-tab" onclick="switchSub('${node.id}', 'meds', this)">ওষুধ (${node.meds.length})</button>` : ''}
+              ${hasTodos ? `<button class="sub-tab" onclick="switchSub('${node.id}', 'todos', this)">করণীয় ও বর্জনীয়</button>` : ''}
+              ${hasFoods ? `<button class="sub-tab" onclick="switchSub('${node.id}', 'foods', this)">খাবার তালিকা</button>` : ''}
+              <button class="sub-tab" onclick="switchSub('${node.id}', 'imgs', this)">ছবি (${node.images.length})</button>
+            </div>
+            <div class="sub-panel active" data-sub="vitals">${vitalsHtml}</div>
+            ${hasMeds ? `<div class="sub-panel" data-sub="meds">${medsHtml}</div>` : ''}
+            ${hasTodos ? `<div class="sub-panel" data-sub="todos">${todosHtml}</div>` : ''}
+            ${hasFoods ? `<div class="sub-panel" data-sub="foods">${foodsHtml}</div>` : ''}
+            <div class="sub-panel" data-sub="imgs">${imgsHtml}</div>
+          </div>
+        `;
+        root.appendChild(art);
+      });
+    }
+    renderTree();
+
+    function toggleBranch(id) {
+      const el = document.getElementById(id);
+      const isOpen = el.classList.toggle('open');
+      el.querySelector('.expand-pill').textContent = isOpen ? 'সংক্ষিপ্ত ▴' : 'বিস্তারিত ▾';
+    }
+
+    function toggleAllBranches(openAll) {
+      document.querySelectorAll('.branch').forEach(b => {
+        const shouldOpen = openAll || b.classList.contains('is-current');
+        b.classList.toggle('open', shouldOpen);
+        b.querySelector('.expand-pill').textContent = shouldOpen ? 'সংক্ষিপ্ত ▴' : 'বিস্তারিত ▾';
+      });
+    }
+
+    function switchSub(nodeId, subName, btn) {
+      const node = document.getElementById(nodeId);
+      node.querySelectorAll('.sub-tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      node.querySelectorAll('.sub-panel').forEach(p => {
+        p.classList.toggle('active', p.dataset.sub === subName);
+      });
+    }
+
+    function switchTab(panelId, btn) {
+      document.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      document.getElementById(panelId).classList.add('active');
+      toggleDrawer(false);
+      document.getElementById('mainPane').scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    let activeCat = 'all';
+    function filterDocs(cat, btn) {
+      activeCat = cat;
+      document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderGallery();
+    }
+
+    function renderGallery() {
+      const q = (document.getElementById('docSearch').value || '').trim().toLowerCase();
+      const grid = document.getElementById('galGrid');
+      grid.innerHTML = '';
+      DOCS.forEach(d => {
+        if (activeCat !== 'all' && d.cat !== activeCat) return;
+        if (q && !(d.title + ' ' + d.note + ' ' + d.date + ' ' + d.file).toLowerCase().includes(q)) return;
+        const card = document.createElement('div');
+        card.className = 'gal-card';
+        card.onclick = () => openLB(d.file);
+        card.innerHTML = `
+          <img src="documents/${d.file}" alt="${d.title}" loading="lazy" />
+          <div class="gal-meta">
+            <div class="gal-date">${d.date}</div>
+            <div class="gal-title">${d.title}</div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+    renderGallery();
+
+    let lbIdx = 0, lbZoom = 1, lbRot = 0;
+    function openLB(file) {
+      lbIdx = Math.max(0, DOCS.findIndex(d => d.file === file));
+      lbZoom = 1; lbRot = 0;
+      drawLB();
+      document.getElementById('lightbox').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function drawLB() {
+      const d = DOCS[lbIdx];
+      const img = document.getElementById('lbImg');
+      img.src = 'documents/' + d.file;
+      img.style.transform = `scale(${lbZoom}) rotate(${lbRot}deg)`;
+      document.getElementById('lbTitle').textContent = d.title;
+      document.getElementById('lbMeta').textContent = `${d.date} • ${d.file} (${lbIdx + 1}/${DOCS.length})`;
+      document.getElementById('lbNote').textContent = d.note;
+      document.getElementById('lbRaw').href = 'documents/' + d.file;
+    }
+    function stepLB(dir) { lbIdx = (lbIdx + dir + DOCS.length) % DOCS.length; lbZoom = 1; lbRot = 0; drawLB(); }
+    function zoomLB(delta) { lbZoom = Math.min(3, Math.max(0.5, lbZoom + delta)); drawLB(); }
+    function rotLB() { lbRot = (lbRot + 90) % 360; drawLB(); }
+    function closeLB() { document.getElementById('lightbox').classList.remove('open'); document.body.style.overflow = ''; }
+
+    document.addEventListener('keydown', e => {
+      if (!document.getElementById('lightbox').classList.contains('open')) return;
+      if (e.key === 'Escape') closeLB();
+      if (e.key === 'ArrowRight') stepLB(1);
+      if (e.key === 'ArrowLeft') stepLB(-1);
+    });
+  </script>
+</body>
+</html>
